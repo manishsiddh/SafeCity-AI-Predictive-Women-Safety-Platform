@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 Advanced SafeCity+ AI (Frontend + Backend)
 -----------------------------------------
@@ -19,3 +20,6 @@ Backend:
 
 Notes:
  - This is a demo prototype for submission. For production, move to a database and secure auth.
+=======
+# SafeCity-AI-Predictive-Women-Safety-Platform
+>>>>>>> ae3d60f9ed510377eb06a935cc1782d808dd1d36
